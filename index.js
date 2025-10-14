@@ -8,7 +8,7 @@ var exshow=document.getElementById("ex-show");
 var smpp=document.getElementById("smpp");
 var lpsmpp=document.getElementById("lp-smpp");
 var exsmpp=document.getElementById("ex-smpp");
-var smppmc=new Audio("g.mp3");
+var smppmc=new Audio("angels.mp3");
 var header=document.getElementById("header");
 
 var footer=document.getElementById("footer");
@@ -604,6 +604,7 @@ pilihpengguna.addEventListener("change",function(){
 repengguna.addEventListener("click",function(){
     window.location.reload();
 })
+
 
 
 
